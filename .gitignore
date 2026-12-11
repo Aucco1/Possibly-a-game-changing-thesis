@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.vscode/
+*.fif
+*.edf
+*.bdf
+*.set
+*.vhdr
+*.vmrk
+*.eeg
+*.h5
+*.hdf5
